@@ -1,0 +1,20 @@
+@model PharmaERP.Web.Models.Products.ProductFormViewModel
+<div asp-validation-summary="ModelOnly" class="alert alert-danger"></div>
+<div class="row g-3">
+    <div class="col-md-4"><label asp-for="ProductCode" class="form-label"></label><input asp-for="ProductCode" class="form-control" /><span asp-validation-for="ProductCode" class="text-danger"></span></div>
+    <div class="col-md-8"><label asp-for="ProductName" class="form-label"></label><input asp-for="ProductName" class="form-control" /><span asp-validation-for="ProductName" class="text-danger"></span></div>
+    <div class="col-md-6"><label asp-for="GenericName" class="form-label"></label><input asp-for="GenericName" class="form-control" /></div>
+    <div class="col-md-6"><label asp-for="BrandName" class="form-label"></label><input asp-for="BrandName" class="form-control" /></div>
+    <div class="col-md-6"><label asp-for="ProductCategoryId" class="form-label"></label><select asp-for="ProductCategoryId" asp-items="ViewBag.Categories" class="form-select"><option value="">Select category</option></select><span asp-validation-for="ProductCategoryId" class="text-danger"></span></div>
+    <div class="col-md-6"><label asp-for="ProductType" class="form-label"></label><select asp-for="ProductType" asp-items="Html.GetEnumSelectList<PharmaERP.Web.Models.Products.ProductType>()" class="form-select"></select></div>
+    <div class="col-md-4"><label asp-for="DosageForm" class="form-label"></label><input asp-for="DosageForm" class="form-control" placeholder="Tablet / Capsule / Syrup" /></div>
+    <div class="col-md-4"><label asp-for="Strength" class="form-label"></label><input asp-for="Strength" class="form-control" placeholder="500 mg" /></div>
+    <div class="col-md-4"><label asp-for="UnitOfMeasure" class="form-label"></label><input asp-for="UnitOfMeasure" class="form-control" /></div>
+    <div class="col-md-6"><label asp-for="Manufacturer" class="form-label"></label><input asp-for="Manufacturer" class="form-control" /></div>
+    <div class="col-md-6"><label asp-for="StorageCondition" class="form-label"></label><input asp-for="StorageCondition" class="form-control" placeholder="Store below 25°C" /></div>
+    <div class="col-md-4"><label asp-for="HSNCode" class="form-label"></label><input asp-for="HSNCode" class="form-control" /></div>
+    <div class="col-md-4"><label asp-for="GstPercent" class="form-label"></label><input asp-for="GstPercent" type="number" min="0" max="100" step="0.01" class="form-control" /></div>
+    <div class="col-md-4"><label asp-for="Barcode" class="form-label"></label><input asp-for="Barcode" class="form-control" /></div>
+    <div class="col-md-6 form-check ms-2"><input asp-for="IsPrescriptionRequired" class="form-check-input" /><label asp-for="IsPrescriptionRequired" class="form-check-label"></label></div>
+    <div class="col-md-6 form-check ms-2"><input asp-for="IsActive" class="form-check-input" /><label asp-for="IsActive" class="form-check-label">Active product</label></div>
+</div>
