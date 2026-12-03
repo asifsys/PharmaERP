@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PharmaERP.Salary.Tests")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a5f638bfe183782ab941e4dd1ce2347ccf87cdf5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+6342bdf03b2605128e5f4e4e7773208d9cf7e61e")]
 [assembly: System.Reflection.AssemblyProductAttribute("PharmaERP.Salary.Tests")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PharmaERP.Salary.Tests")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

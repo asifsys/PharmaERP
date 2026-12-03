@@ -1,0 +1,9 @@
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json
+C:\Users\MrGenius\Downloads\PharmaERPOld\src\Services\Product\PharmaERP.Product.API\obj\Debug\net10.0\staticwebassets.build.json

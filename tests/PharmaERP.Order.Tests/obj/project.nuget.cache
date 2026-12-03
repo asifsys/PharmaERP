@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "7BYrJMfFo/4=",
+  "dgSpecHash": "8YCEH+pvuQc=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\tests\\PharmaERP.Order.Tests\\PharmaERP.Order.Tests.csproj",
+  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\tests\\PharmaERP.Order.Tests\\PharmaERP.Order.Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MrGenius\\.nuget\\packages\\coverlet.collector\\6.0.4\\coverlet.collector.6.0.4.nupkg.sha512",
     "C:\\Users\\MrGenius\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",

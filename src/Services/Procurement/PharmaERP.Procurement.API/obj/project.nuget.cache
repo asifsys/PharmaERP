@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "6znXJOrGct8=",
+  "dgSpecHash": "+WgBPln3Qxs=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Procurement\\PharmaERP.Procurement.API\\PharmaERP.Procurement.API.csproj",
+  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Procurement\\PharmaERP.Procurement.API\\PharmaERP.Procurement.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MrGenius\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.14\\microsoft.aspnetcore.openapi.10.0.14.nupkg.sha512",
     "C:\\Users\\MrGenius\\.nuget\\packages\\microsoft.openapi\\2.12.2\\microsoft.openapi.2.12.2.nupkg.sha512",

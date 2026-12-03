@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Shared\\PharmaERP.Shared.csproj",
+      "projectUniqueName": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Shared\\PharmaERP.Shared.csproj",
       "projectName": "PharmaERP.Shared",
-      "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Shared\\PharmaERP.Shared.csproj",
+      "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Shared\\PharmaERP.Shared.csproj",
       "packagesPath": "C:\\Users\\MrGenius\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Shared\\obj\\",
+      "outputPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Shared\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -75,7 +75,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.CSharp": "(,4.7.32767]",
           "Microsoft.VisualBasic": "(,10.4.32767]",

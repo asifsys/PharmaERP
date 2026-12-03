@@ -1,29 +1,22 @@
 html {
-  font-size: 14px;
+    font-size: 14px;
+    position: relative;
+    min-height: 100%;
 }
 
 @media (min-width: 768px) {
-  html {
-    font-size: 16px;
-  }
+    html {
+        font-size: 16px;
+    }
 }
 
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
-  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
-}
-
-html {
-  position: relative;
-  min-height: 100%;
-}
-
-body {
-  margin-bottom: 60px;
+    box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
-  color: var(--bs-secondary-color);
-  text-align: end;
+    color: var(--bs-secondary-color);
+    text-align: end;
 }
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
@@ -38,6 +31,7 @@ body {
 
 body {
     margin: 0;
+    margin-bottom: 60px;
     background: var(--erp-background);
     font-family: Arial, sans-serif;
 }
@@ -47,25 +41,46 @@ body {
     min-height: 100vh;
 }
 
+/* DYNAMIC HOVER SIDEBAR */
 .erp-sidebar {
-    width: 250px;
+    width: 70px;
     background: var(--erp-sidebar);
     color: white;
     display: flex;
     flex-direction: column;
     flex-shrink: 0;
+    overflow-x: hidden;
+    white-space: nowrap;
+    transition: width 0.3s ease;
 }
+
+    .erp-sidebar:hover {
+        width: 250px;
+    }
 
 .erp-brand {
     padding: 22px;
     font-size: 23px;
     font-weight: bold;
     border-bottom: 1px solid #344b65;
+    display: flex;
+    align-items: center;
 }
 
 .brand-icon {
     color: #64d8a5;
-    margin-right: 8px;
+    min-width: 26px;
+    text-align: center;
+    margin-right: 12px;
+}
+
+.brand-text {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.erp-sidebar:hover .brand-text {
+    opacity: 1;
 }
 
 .sidebar-section {
@@ -74,34 +89,72 @@ body {
     color: #9caec1;
     font-weight: bold;
     letter-spacing: 1px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.erp-sidebar:hover .sidebar-section {
+    opacity: 1;
 }
 
 .sidebar-menu a {
-    display: block;
-    padding: 10px 20px;
+    display: flex;
+    align-items: center;
+    padding: 11px 22px;
     color: #dce5ef;
     text-decoration: none;
     font-size: 13px;
+    transition: background 0.2s ease, color 0.2s ease, padding-left 0.2s ease;
 }
 
-    .sidebar-menu a:hover,
-    .sidebar-menu a.active {
-        background: #294b6e;
-        color: #72d6b1;
-    }
+.menu-icon {
+    min-width: 26px;
+    text-align: center;
+    font-size: 16px;
+    margin-right: 14px;
+}
+
+.menu-text {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.erp-sidebar:hover .menu-text {
+    opacity: 1;
+}
+
+.sidebar-menu a:hover, .sidebar-menu a.active {
+    background: #294b6e;
+    color: #72d6b1;
+}
+
+.erp-sidebar:hover .sidebar-menu a:hover {
+    padding-left: 26px;
+}
 
 .sidebar-footer {
     padding: 20px;
     margin-top: auto;
     border-top: 1px solid #344b65;
     font-size: 12px;
+    min-height: 75px;
 }
 
-    .sidebar-footer small {
-        display: block;
-        color: #9caec1;
-    }
+.footer-text {
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
 
+.erp-sidebar:hover .footer-text {
+    opacity: 1;
+}
+
+.sidebar-footer small {
+    display: block;
+    color: #9caec1;
+}
+
+/* MAIN CONTENT */
 .erp-main {
     flex: 1;
     min-width: 0;
@@ -173,10 +226,13 @@ body {
 }
 
 @media(max-width: 768px) {
-
     .erp-sidebar {
-        width: 190px;
+        width: 65px;
     }
+
+        .erp-sidebar:hover {
+            width: 210px;
+        }
 
     .erp-content {
         padding: 12px;
@@ -188,14 +244,17 @@ body {
 }
 
 @media(max-width: 576px) {
-
     .erp-wrapper {
         display: block;
     }
 
-    .erp-sidebar {
+    .erp-sidebar, .erp-sidebar:hover {
         width: 100%;
         min-height: auto;
+    }
+
+    .brand-text, .sidebar-section, .menu-text, .footer-text {
+        opacity: 1;
     }
 
     .sidebar-menu {

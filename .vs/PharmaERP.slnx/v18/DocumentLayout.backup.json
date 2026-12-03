@@ -1,42 +1,74 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\",
+  "WorkspaceRootPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\product\\pharmaerp.product.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\product\\pharmaerp.product.api\\controllers\\productcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\services\\product\\pharmaerp.product.api\\controllers\\productcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\controllers\\productcategoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\product\\pharmaerp.product.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\product\\pharmaerp.product.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\services\\productapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\services\\productapiclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\services\\product\\pharmaerp.product.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\services\\product\\pharmaerp.product.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
       "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBC0FBA3-1309-62A7-73DD-A1C674CCFEDC}|src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\identity\\pharmaerp.identity.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{DBC0FBA3-1309-62A7-73DD-A1C674CCFEDC}|src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj|solutionrelative:src\\services\\identity\\pharmaerp.identity.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\services\\product\\pharmaerp.product.api\\services\\productcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\services\\productcategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBC0FBA3-1309-62A7-73DD-A1C674CCFEDC}|src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\identity\\pharmaerp.identity.api\\pharmaerp.identity.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{DBC0FBA3-1309-62A7-73DD-A1C674CCFEDC}|src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj|solutionrelative:src\\services\\identity\\pharmaerp.identity.api\\pharmaerp.identity.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\services\\product\\pharmaerp.product.api\\entities\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\entities\\producttype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\product\\pharmaerp.product.api\\dtos\\categoryrequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\dtos\\categoryrequests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\models\\products\\productviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\models\\products\\productviewmodels.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{DBC0FBA3-1309-62A7-73DD-A1C674CCFEDC}|src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\identity\\pharmaerp.identity.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{DBC0FBA3-1309-62A7-73DD-A1C674CCFEDC}|src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj|solutionrelative:src\\services\\identity\\pharmaerp.identity.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{141DDBB5-DBDC-CE05-5C46-97F6EC0E5F82}|src\\Services\\Dashboard\\PharmaERP.Dashboard.API\\PharmaERP.Dashboard.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerp\\src\\services\\dashboard\\pharmaerp.dashboard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{141DDBB5-DBDC-CE05-5C46-97F6EC0E5F82}|src\\Services\\Dashboard\\PharmaERP.Dashboard.API\\PharmaERP.Dashboard.API.csproj|solutionrelative:src\\services\\dashboard\\pharmaerp.dashboard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\pharmaerp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\pharmaerp.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\services\\product\\pharmaerp.product.api\\pharmaerp.product.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\pharmaerp.product.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\views\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\web\\pharmaerp.web\\views\\products\\_form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2E7C2EEB-5E18-BECC-39F1-6FA2132FB223}|src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj|solutionrelative:src\\web\\pharmaerp.web\\views\\products\\_form.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|c:\\users\\mrgenius\\downloads\\pharmaerpold\\src\\services\\product\\pharmaerp.product.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8FF7C050-CA9C-3A72-E2E2-B2F3F917A08F}|src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj|solutionrelative:src\\services\\product\\pharmaerp.product.api\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -46,119 +78,221 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "ProductsController.cs",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductsController.cs",
-              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductsController.cs",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductsController.cs",
-              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductsController.cs",
-              "ViewState": "AgIAABkAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-08T08:00:11.048Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "ProductCategoriesController.cs",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductCategoriesController.cs",
-              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductCategoriesController.cs",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductCategoriesController.cs",
-              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductCategoriesController.cs",
-              "ViewState": "AgIAAAoAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-08T07:51:36.581Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PharmaERP.Identity.API.csproj",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj",
-              "RelativeDocumentMoniker": "src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj",
-              "RelativeToolTip": "src\\Services\\Identity\\PharmaERP.Identity.API\\PharmaERP.Identity.API.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-11-06T16:13:38.148Z"
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\appsettings.json",
-              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\appsettings.json",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\appsettings.json",
-              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAARAAAAAAAAAA==",
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-06T16:08:12.346Z",
+              "WhenOpened": "2026-12-02T12:56:37.692Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "CategoryRequests.cs",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\DTOs\\CategoryRequests.cs",
-              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\DTOs\\CategoryRequests.cs",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\DTOs\\CategoryRequests.cs",
-              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\DTOs\\CategoryRequests.cs",
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\appsettings.json",
+              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\appsettings.json",
+              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-06T16:06:06.274Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Identity\\PharmaERP.Identity.API\\Program.cs",
-              "RelativeDocumentMoniker": "src\\Services\\Identity\\PharmaERP.Identity.API\\Program.cs",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Identity\\PharmaERP.Identity.API\\Program.cs",
-              "RelativeToolTip": "src\\Services\\Identity\\PharmaERP.Identity.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-06T13:43:35.666Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Dashboard\\PharmaERP.Dashboard.API\\Program.cs",
-              "RelativeDocumentMoniker": "src\\Services\\Dashboard\\PharmaERP.Dashboard.API\\Program.cs",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Dashboard\\PharmaERP.Dashboard.API\\Program.cs",
-              "RelativeToolTip": "src\\Services\\Dashboard\\PharmaERP.Dashboard.API\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAAEAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-06T13:14:15.936Z"
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-02T16:58:29.928Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\Program.cs",
-              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\Program.cs",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\Program.cs",
-              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\Program.cs",
-              "ViewState": "AgIAAFUAAAAAAAAAAAAAAFoAAAAAAAAAAAAAAA==",
+              "Title": "ProductApiClient.cs",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Services\\ProductApiClient.cs",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\Services\\ProductApiClient.cs",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Services\\ProductApiClient.cs",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\Services\\ProductApiClient.cs",
+              "ViewState": "AgIAAAMBAAAAAAAAAAAcwAsBAAAxAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-06T13:14:06.735Z",
+              "WhenOpened": "2026-12-02T07:57:49.822Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductCategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductCategoriesController.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductCategoriesController.cs",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductCategoriesController.cs",
+              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductCategoriesController.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAIwBwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:19:18.096Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAmwJQAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T11:22:34.534Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Identity\\PharmaERP.Identity.API\\appsettings.json",
-              "RelativeDocumentMoniker": "src\\Services\\Identity\\PharmaERP.Identity.API\\appsettings.json",
-              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Identity\\PharmaERP.Identity.API\\appsettings.json",
-              "RelativeToolTip": "src\\Services\\Identity\\PharmaERP.Identity.API\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAAAAAAAAAAAA==",
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\appsettings.Development.json",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-11-06T18:05:02.931Z"
+              "WhenOpened": "2026-12-02T13:51:18.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Program.cs",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Program.cs",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\Program.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAswEEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T13:53:02.178Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ProductCategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Services\\ProductCategoryService.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\Services\\ProductCategoryService.cs",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Services\\ProductCategoryService.cs",
+              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\Services\\ProductCategoryService.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAnwBsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:35:10.828Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductType.cs",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Entities\\ProductType.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\Entities\\ProductType.cs",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Entities\\ProductType.cs",
+              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\Entities\\ProductType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:55:08.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductViewModels.cs",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Models\\Products\\ProductViewModels.cs",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\Models\\Products\\ProductViewModels.cs",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Models\\Products\\ProductViewModels.cs",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\Models\\Products\\ProductViewModels.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAAAYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T14:55:21.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PharmaERP.Web.csproj",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\PharmaERP.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-02T13:03:29.631Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "_Form.cshtml",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Views\\Products\\_Form.cshtml",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\Views\\Products\\_Form.cshtml",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Views\\Products\\_Form.cshtml",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\Views\\Products\\_Form.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T11:02:11.136Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAQwEMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T10:49:08.962Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAIcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T13:38:54.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "PharmaERP.Product.API.csproj",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-02T13:02:39.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Views\\Products\\Create.cshtml",
+              "RelativeDocumentMoniker": "src\\Web\\PharmaERP.Web\\Views\\Products\\Create.cshtml",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Web\\PharmaERP.Web\\Views\\Products\\Create.cshtml",
+              "RelativeToolTip": "src\\Web\\PharmaERP.Web\\Views\\Products\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-02T10:49:49.04Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductsController.cs",
+              "ToolTip": "C:\\Users\\MrGenius\\Downloads\\PharmaERPOld\\src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "src\\Services\\Product\\PharmaERP.Product.API\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-02T07:57:49.869Z"
             }
           ]
         }

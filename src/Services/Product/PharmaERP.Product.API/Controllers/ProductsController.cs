@@ -12,9 +12,10 @@ namespace PharmaERP.Product.API.Controllers;
 public sealed class ProductsController(IProductService service) : ControllerBase
 {
     [HttpGet]
-    public async Task<ActionResult<PagedResult<ProductResponse>>> Search(
-        [FromQuery] ProductQuery query, CancellationToken cancellationToken) =>
-        Ok(await service.SearchAsync(query, cancellationToken));
+    public async Task<ActionResult<PagedResult<ProductResponse>>> Search([FromQuery] ProductQuery query, CancellationToken cancellationToken)
+    {
+       return  Ok(await service.SearchAsync(query, cancellationToken));
+    }
 
     [HttpGet("{id:int}")]
     public async Task<ActionResult<ProductResponse>> GetById(int id, CancellationToken cancellationToken)
@@ -28,7 +29,7 @@ public sealed class ProductsController(IProductService service) : ControllerBase
         Ok(await service.GetDashboardSummaryAsync(cancellationToken));
 
     [HttpPost]
-   // [Authorize(Policy = "ProductWrite")]
+    [Authorize(Policy = "ProductWrite")]
     public async Task<ActionResult<ProductResponse>> Create(
         [FromBody] CreateProductRequest request, CancellationToken cancellationToken)
     {

@@ -8,18 +8,17 @@ namespace PharmaERP.Product.API.Controllers;
 
 [ApiController]
 [Route("api/product-categories")]
-[Authorize(Policy = "ProductRead")]
+//[Authorize(Policy = "ProductRead")]
 public sealed class ProductCategoriesController(IProductCategoryService service) : ControllerBase
 {
     [HttpGet]
-    public async Task<ActionResult<IReadOnlyList<ProductCategoryResponse>>> GetAll(
-        [FromQuery] bool activeOnly = true, CancellationToken cancellationToken = default) =>
-        Ok(await service.GetAllAsync(activeOnly, cancellationToken));
-
+    public async Task<ActionResult<IReadOnlyList<ProductCategoryResponse>>> GetAll([FromQuery] bool activeOnly = true, CancellationToken cancellationToken = default)
+    {
+     return   Ok(await service.GetAllAsync(activeOnly, cancellationToken));
+    }
     [HttpPost]
     [Authorize(Policy = "ProductWrite")]
-    public async Task<ActionResult<ProductCategoryResponse>> Create(
-        [FromBody] CreateProductCategoryRequest request, CancellationToken cancellationToken)
+    public async Task<ActionResult<ProductCategoryResponse>> Create([FromBody] CreateProductCategoryRequest request, CancellationToken cancellationToken)
     {
         try
         {
@@ -30,9 +29,8 @@ public sealed class ProductCategoriesController(IProductCategoryService service)
     }
 
     [HttpPut("{id:int}")]
-    [Authorize(Policy = "ProductWrite")]
-    public async Task<ActionResult<ProductCategoryResponse>> Update(
-        int id, [FromBody] UpdateProductCategoryRequest request, CancellationToken cancellationToken)
+    //[Authorize(Policy = "ProductWrite")]
+    public async Task<ActionResult<ProductCategoryResponse>> Update(int id, [FromBody] UpdateProductCategoryRequest request, CancellationToken cancellationToken)
     {
         try
         {

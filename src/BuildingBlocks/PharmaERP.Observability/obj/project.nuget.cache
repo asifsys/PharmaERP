@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "Ph4iEZVF8Xo=",
+  "dgSpecHash": "TecgDq30x/Q=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj",
+  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MrGenius\\.nuget\\packages\\microsoft.extensions.configuration\\10.0.0\\microsoft.extensions.configuration.10.0.0.nupkg.sha512",
     "C:\\Users\\MrGenius\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\10.0.0\\microsoft.extensions.configuration.abstractions.10.0.0.nupkg.sha512",

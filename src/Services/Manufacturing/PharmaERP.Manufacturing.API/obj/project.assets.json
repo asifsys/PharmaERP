@@ -428,11 +428,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Manufacturing\\PharmaERP.Manufacturing.API\\PharmaERP.Manufacturing.API.csproj",
+      "projectUniqueName": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Manufacturing\\PharmaERP.Manufacturing.API\\PharmaERP.Manufacturing.API.csproj",
       "projectName": "PharmaERP.Manufacturing.API",
-      "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Manufacturing\\PharmaERP.Manufacturing.API\\PharmaERP.Manufacturing.API.csproj",
+      "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Manufacturing\\PharmaERP.Manufacturing.API\\PharmaERP.Manufacturing.API.csproj",
       "packagesPath": "C:\\Users\\MrGenius\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Manufacturing\\PharmaERP.Manufacturing.API\\obj\\",
+      "outputPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Manufacturing\\PharmaERP.Manufacturing.API\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -455,8 +455,8 @@
           "framework": "net10.0",
           "targetAlias": "net10.0",
           "projectReferences": {
-            "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj": {
-              "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj"
+            "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj": {
+              "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj"
             }
           }
         }
@@ -502,7 +502,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
         "packagesToPrune": {
           "Microsoft.AspNetCore": "(,10.0.32767]",
           "Microsoft.AspNetCore.Antiforgery": "(,10.0.32767]",

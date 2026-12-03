@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0JsTFCANUxE=",
+  "dgSpecHash": "n26vNuAD4g0=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Gateway\\PharmaERP.Gateway\\PharmaERP.Gateway.csproj",
+  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Gateway\\PharmaERP.Gateway\\PharmaERP.Gateway.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MrGenius\\.nuget\\packages\\system.io.hashing\\8.0.0\\system.io.hashing.8.0.0.nupkg.sha512",
     "C:\\Users\\MrGenius\\.nuget\\packages\\yarp.reverseproxy\\2.3.0\\yarp.reverseproxy.2.3.0.nupkg.sha512"

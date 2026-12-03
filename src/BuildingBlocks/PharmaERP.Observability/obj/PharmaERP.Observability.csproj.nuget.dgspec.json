@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj": {}
+    "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj": {}
   },
   "projects": {
-    "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj": {
+    "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj",
+        "projectUniqueName": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj",
         "projectName": "PharmaERP.Observability",
-        "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj",
+        "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Observability\\PharmaERP.Observability.csproj",
         "packagesPath": "C:\\Users\\MrGenius\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\BuildingBlocks\\PharmaERP.Observability\\obj\\",
+        "outputPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\BuildingBlocks\\PharmaERP.Observability\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -86,7 +86,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.403/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.404/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

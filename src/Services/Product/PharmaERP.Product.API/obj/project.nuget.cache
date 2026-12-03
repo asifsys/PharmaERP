@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "/QCH/Yrev4U=",
+  "dgSpecHash": "hXlroaM2hms=",
   "success": true,
-  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+  "projectFilePath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\MrGenius\\.nuget\\packages\\azure.core\\1.50.0\\azure.core.1.50.0.nupkg.sha512",
     "C:\\Users\\MrGenius\\.nuget\\packages\\azure.identity\\1.17.1\\azure.identity.1.17.1.nupkg.sha512",
@@ -71,9 +71,9 @@
       "code": "NU1902",
       "level": "Warning",
       "message": "Package 'System.Security.Cryptography.Pkcs' 9.0.11 has a known moderate severity vulnerability, https://github.com/advisories/GHSA-2fmv-rv2c-59x7",
-      "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+      "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+      "filePath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
       "libraryId": "System.Security.Cryptography.Pkcs",
       "targetGraphs": [
         "net10.0"
@@ -83,9 +83,9 @@
       "code": "NU1903",
       "level": "Warning",
       "message": "Package 'System.Security.Cryptography.Pkcs' 9.0.11 has a known high severity vulnerability, https://github.com/advisories/GHSA-846f-f764-76mx",
-      "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+      "projectPath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
       "warningLevel": 1,
-      "filePath": "C:\\Users\\MrGenius\\Downloads\\PharmaERP\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
+      "filePath": "C:\\Users\\MrGenius\\Downloads\\PharmaErp\\src\\Services\\Product\\PharmaERP.Product.API\\PharmaERP.Product.API.csproj",
       "libraryId": "System.Security.Cryptography.Pkcs",
       "targetGraphs": [
         "net10.0"

@@ -33,8 +33,7 @@ public sealed class ProductCategoryService(IProductCategoryRepository categories
         return Map(category);
     }
 
-    public async Task<IReadOnlyList<ProductCategoryResponse>> GetAllAsync(
-        bool activeOnly, CancellationToken cancellationToken)
+    public async Task<IReadOnlyList<ProductCategoryResponse>> GetAllAsync(bool activeOnly, CancellationToken cancellationToken)
     {
         var q = categories.Query();
         if (activeOnly) q = q.Where(x => x.IsActive);
